@@ -61,13 +61,14 @@ CROSS JOIN table2;
 
 ## SELF JOIN
 ```sql
-SELECT a.name,
-       b.name
-FROM employee a
-JOIN employee b
-ON a.manager_id = b.id; -- common/related column but within same table
+SELECT a.column1, b.column2
+FROM table_name AS a
+JOIN table_name AS b
+ON a.common_column = b.common_column; -- common/related column but within same table
 
 -- use it when rows in the same table are related to other rows in that same table.
+
+-- a and b aliases name for the same table.
 ```
 
 ---
@@ -190,6 +191,8 @@ ON e.e_manager = m.e_id;
 ```
 
 ```
+Key idea: e and m are aliases representing two different roles of the same employees table.
+
 employees e              employees m
      ↓                        ↓
 employee                  manager

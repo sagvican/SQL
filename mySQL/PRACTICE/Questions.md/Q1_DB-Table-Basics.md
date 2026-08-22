@@ -1,4 +1,4 @@
-> # Database, Constraints, Table, Insert, Select, & Alias
+> # Database, Table, Insert, Select, & Alias
 
 ## DATABASE
 ```sql
@@ -10,54 +10,6 @@ USE database_name; -- Select a database
 
 DROP DATABASE database_name; -- Delete a database
 ```
-
-## CONSTRAINTS
-```sql
--- PRIMARY KEY
-CREATE TABLE table_name (
-    id INT PRIMARY KEY
-);
-```
-
-```sql
--- FOREIGN KEY
-CREATE TABLE orders (
-    order_id INT PRIMARY KEY,
-    customer_id INT,
-    FOREIGN KEY (customer_id)
-    REFERENCES customers(customer_id)
-);
-```
-
-```sql
--- UNIQUE
-email VARCHAR(100) UNIQUE
-```
-
-```sql
--- NOT NULL
-name VARCHAR(100) NOT NULL
-```
-
-```sql
--- DEFAULT : - A constraint that specifies a default value to use when no value is explicitly provided in an INSERT statement.
-
-status VARCHAR(20) DEFAULT 'Pending'
-```
-
-```sql
--- CHECK : - used to limit the type of data that can be inserted into a column or an entire table. It ensures that all values in a column satisfy a specific Boolean (true/false) condition.
-
-age INT CHECK (age >= 18)
-```
-
-```sql
--- AUTO_INCREMENT : Automatically generates unique number when a new record is inserted into a table.
-
-id INT AUTO_INCREMENT PRIMARY KEY
-```
-<br/>
-
 
 ## TABLE
 

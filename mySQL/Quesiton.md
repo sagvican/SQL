@@ -1,19 +1,5 @@
 > # SQL Practice Set
 
-# Question 9 - Constraints
-
-Create a table named **teachers** with:
-
-* PRIMARY KEY
-* UNIQUE email
-* CHECK salary > 30000
-* DEFAULT department
-* FOREIGN KEY to another table (optional)
-
-Insert valid and invalid records to test constraints.
-
----
-
 # Question 10 - UNION
 
 Create another table:
