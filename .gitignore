@@ -1,0 +1,155 @@
+# ==========================================
+# Environment & Secrets (any depth)
+# ==========================================
+**/.env
+**/.env.*
+!**/.env.example
+!**/.env.template
+**/*.pem
+**/*.key
+**/*.p12
+**/*.pfx
+**/*.crt
+
+# ==========================================
+# OS & Editor Artifacts (any depth)
+# ==========================================
+**/.DS_Store
+**/Thumbs.db
+**/.vscode/*
+!**/.vscode/settings.json
+!**/.vscode/tasks.json
+!**/.vscode/launch.json
+!**/.vscode/extensions.json
+**/.idea/
+**/*.swp
+**/*.swo
+*.sublime-project
+*.sublime-workspace
+
+# ==========================================
+# TypeScript & JavaScript (nested-aware)
+# ==========================================
+**/node_modules/
+**/.pnp/
+.pnp.*
+
+# Build & bundle outputs
+**/dist/
+**/build/
+**/out/
+**/.next/
+**/.nuxt/
+**/.output/
+**/.svelte-kit/
+**/.astro/
+**/*.tsbuildinfo
+
+# Test & coverage
+**/coverage/
+**/.nyc_output/
+
+# Logs & caches
+**/*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+**/.eslintcache
+**/.parcel-cache/
+**/.turbo/
+**/.cache/
+
+# ==========================================
+# Python (nested-aware)
+# ==========================================
+**/__pycache__/
+**/*.py[cod]
+*$py.class
+**/*.so
+
+# Virtual environments
+**/.venv/
+**/venv/
+**/ENV/
+**/env/
+**/.conda/
+
+# Packaging, builds & tests
+**/build/
+**/dist/
+**/*.egg-info/
+**/.eggs/
+**/.pytest_cache/
+**/.mypy_cache/
+**/.ruff_cache/
+**/.tox/
+**/.coverage
+**/htmlcov/
+**/*.whl
+**/*.tar.gz
+
+# Jupyter / local scripts
+**/.ipynb_checkpoints/
+
+# ==========================================
+# MongoDB (local data, dumps & logs)
+# ==========================================
+# Local mongod data directories & WiredTiger storage
+**/data/db/
+**/mongodb-data/
+**/mongo-data/
+**/*.wt
+**/WiredTiger*
+**/mongod.lock
+**/storage.bson
+**/diagnostic.data/
+
+# mongodump / mongorestore archives & BSON exports
+**/dump/
+**/*.bson
+**/*.metadata.json
+**/*.archive
+**/*.archive.gz
+
+# MongoDB logs & shell history
+**/mongod.log
+**/mongos.log
+**/.dbshell
+**/.mongosh/
+
+# ==========================================
+# PostgreSQL (local clusters, dumps & WAL)
+# ==========================================
+# Local PostgreSQL data directories (initdb / pgdata)
+**/pgdata/
+**/postgres-data/
+**/postgresql-data/
+**/data/pg/
+**/PG_VERSION
+**/base/
+**/global/
+**/pg_wal/
+**/pg_xlog/
+**/pg_stat/
+**/pg_stat_tmp/
+**/pg_tblspc/
+**/pg_subtrans/
+**/pg_twophase/
+**/pg_logical/
+**/pg_replslot/
+**/pg_commit_ts/
+**/pg_dynshmem/
+**/pg_multixact/
+**/pg_notify/
+**/pg_serial/
+**/pg_snapshots/
+**/postmaster.pid
+**/postmaster.opts
+
+# pg_dump / pg_restore custom, tar & plain SQL dumps
+**/*.dump
+**/*.backup
+**/*.sql.gz
+**/*_dump.sql
+**/pg_dump*.sql
