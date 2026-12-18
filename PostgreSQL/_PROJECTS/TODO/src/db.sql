@@ -2,13 +2,12 @@
 
 -- \c pern_todo -- Selects pern_todo database
 
-CREATE TABLE IF NOT EXISTS todo (
+CREATE TABLE IF NOT EXISTS todos (
   id SERIAL PRIMARY KEY,
   title VARCHAR(255) NOT NULL,
   completed BOOLEAN DEFAULT FALSE,
   created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP
 );
-
 
 /* USE CLI for database creation
 sudo -u postgres createdb pern_todo

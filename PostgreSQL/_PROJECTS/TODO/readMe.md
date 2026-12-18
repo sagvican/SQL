@@ -1,3 +1,4 @@
+## .env
 ```
 PORT=5000
 DB_USER=postgres
@@ -6,6 +7,17 @@ DB_NAME=pern_todo
 DB_PASSWORD=passwd
 DB_PORT=5432
 # (Alternatively, if you use a cloud database like Neon, Supabase, or Render, you can use a single DATABASE_URL string instead)
+```
+
+## Use Below(Package.json) 
+This nodejs built-in feature will auto restarts and also loads env variables. Also You don't need to load/import in entry file.
+
+```json
+{
+    "scripts": {
+        "dev": "node --watch --env-file=.env src/index.js"
+    }
+}
 ```
 
 # Postgres Commands

@@ -1,4 +1,3 @@
-process.loadEnvFile();
 import express from "express";
 import { query } from "./db.js";
 
@@ -28,6 +27,13 @@ app.post("/todos", async (req, res) => {
 app.get("/todos", async (req, res) => {
     try {
         const { rows } = await query("SELECT * FROM todos ORDER BY id ASC");
+
+        if (!rows || rows.length < 1) {
+            return res
+                .status(200)
+                .json({ message: "No todos found", todos: [] });
+        }
+
         res.json(rows);
     } catch (err) {
         console.error(err.message);
